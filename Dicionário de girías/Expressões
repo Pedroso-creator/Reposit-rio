@@ -1,0 +1,15 @@
+dicionario = {
+    "stalker": "investigar a vida de alguém online",
+    "cringe": "algo vergonhoso ou constrangedor",
+    "vdd": "abreviação da palavra verdade",
+    "biscoitar": "postar algo apenas para chamar atenção",
+    "hater": "pessoa que está constantemente criticando os outros",
+    "vlw": "abreviação da palavra valeu"
+}
+
+palavra = input("Digite a palavra que deseja saber o significado: ").strip().lower()
+
+if palavra in dicionario:
+    print(palavra + ": " + dicionario[palavra])
+else:
+    print("Palavra não encontrada no dicionário.")
